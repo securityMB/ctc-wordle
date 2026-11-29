@@ -324,5 +324,19 @@
       "SHEAF"
     ],
     "solveTimeSeconds": 52.5
+  },
+  {
+    "youtubeId": "R_5n8_jlohI",
+    "date": "2026-11-28",
+    "correctWord": "WOOZY",
+    "guesses": [
+      "STILL",
+      "FACER",
+      "BOUGH",
+      "MOODY",
+      "NOOKY",
+      "WOOZY"
+    ],
+    "solveTimeSeconds": 98.36
   }
 ]
