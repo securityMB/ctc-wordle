@@ -338,5 +338,17 @@
       "WOOZY"
     ],
     "solveTimeSeconds": 98.36
+  },
+  {
+    "youtubeId": "ftpvBUjLWnY",
+    "date": "2026-11-29",
+    "correctWord": "PEONY",
+    "guesses": [
+      "EMPTY",
+      "PERKY",
+      "PENNY",
+      "PEONY"
+    ],
+    "solveTimeSeconds": 74.44
   }
 ]
