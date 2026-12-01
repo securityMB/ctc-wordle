@@ -350,5 +350,16 @@
       "PEONY"
     ],
     "solveTimeSeconds": 74.44
+  },
+  {
+    "youtubeId": "28SXABiulSc",
+    "date": "2026-11-30",
+    "correctWord": "WORTH",
+    "guesses": [
+      "OTHER",
+      "THORN",
+      "WORTH"
+    ],
+    "solveTimeSeconds": 62.33
   }
 ]
