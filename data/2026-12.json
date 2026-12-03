@@ -9,5 +9,16 @@
       "SAUCE"
     ],
     "solveTimeSeconds": 42.18
+  },
+  {
+    "youtubeId": "mAdZKJvQsI0",
+    "date": "2026-12-02",
+    "correctWord": "DORKY",
+    "guesses": [
+      "SHOCK",
+      "POKER",
+      "DORKY"
+    ],
+    "solveTimeSeconds": 44.04
   }
 ]
