@@ -20,5 +20,17 @@
       "DORKY"
     ],
     "solveTimeSeconds": 44.04
+  },
+  {
+    "youtubeId": "SVO8brnaJIc",
+    "date": "2026-12-03",
+    "correctWord": "RADAR",
+    "guesses": [
+      "WOULD",
+      "NADIR",
+      "FADER",
+      "RADAR"
+    ],
+    "solveTimeSeconds": 36.5
   }
 ]
