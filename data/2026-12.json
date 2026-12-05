@@ -32,5 +32,18 @@
       "RADAR"
     ],
     "solveTimeSeconds": 36.5
+  },
+  {
+    "youtubeId": "H0H3EzDPu30",
+    "date": "2026-12-04",
+    "correctWord": "FIGHT",
+    "guesses": [
+      "THINK",
+      "LITHE",
+      "MIGHT",
+      "RIGHT",
+      "FIGHT"
+    ],
+    "solveTimeSeconds": 99.97
   }
 ]
