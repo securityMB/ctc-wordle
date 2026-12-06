@@ -45,5 +45,18 @@
       "FIGHT"
     ],
     "solveTimeSeconds": 99.97
+  },
+  {
+    "youtubeId": "o0gaqueKEHc",
+    "date": "2026-12-05",
+    "correctWord": "CRESS",
+    "guesses": [
+      "SWEET",
+      "FRESH",
+      "DRESS",
+      "PRESS",
+      "CRESS"
+    ],
+    "solveTimeSeconds": 60.46
   }
 ]
