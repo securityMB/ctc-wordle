@@ -58,5 +58,17 @@
       "CRESS"
     ],
     "solveTimeSeconds": 60.46
+  },
+  {
+    "youtubeId": "6HucU3QqD_0",
+    "date": "2026-12-06",
+    "correctWord": "RALLY",
+    "guesses": [
+      "GRACE",
+      "MARSH",
+      "NADIR",
+      "RALLY"
+    ],
+    "solveTimeSeconds": 89.59
   }
 ]
