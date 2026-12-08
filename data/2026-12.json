@@ -70,5 +70,17 @@
       "RALLY"
     ],
     "solveTimeSeconds": 89.59
+  },
+  {
+    "youtubeId": "gXnYdhePSmg",
+    "date": "2026-12-07",
+    "correctWord": "DIODE",
+    "guesses": [
+      "NAMES",
+      "WEIRD",
+      "FIELD",
+      "DIODE"
+    ],
+    "solveTimeSeconds": 53.95
   }
 ]
