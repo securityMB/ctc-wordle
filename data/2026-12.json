@@ -94,5 +94,16 @@
       "SMOKY"
     ],
     "solveTimeSeconds": 80.85
+  },
+  {
+    "youtubeId": "QAUkqCrtvAQ",
+    "date": "2026-12-09",
+    "correctWord": "QUIET",
+    "guesses": [
+      "EARLY",
+      "COUPE",
+      "QUIET"
+    ],
+    "solveTimeSeconds": 28.66
   }
 ]
