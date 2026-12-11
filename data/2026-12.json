@@ -105,5 +105,18 @@
       "QUIET"
     ],
     "solveTimeSeconds": 28.66
+  },
+  {
+    "youtubeId": "a56soaEgqWo",
+    "date": "2026-12-10",
+    "correctWord": "SAPPY",
+    "guesses": [
+      "BEGIN",
+      "FLOAT",
+      "HARDY",
+      "VAMPY",
+      "SAPPY"
+    ],
+    "solveTimeSeconds": 89.59
   }
 ]
