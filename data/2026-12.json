@@ -118,5 +118,16 @@
       "SAPPY"
     ],
     "solveTimeSeconds": 89.59
+  },
+  {
+    "youtubeId": "TtDiVtlTYw8",
+    "date": "2026-12-11",
+    "correctWord": "ZILCH",
+    "guesses": [
+      "LIGHT",
+      "HILLY",
+      "ZILCH"
+    ],
+    "solveTimeSeconds": 43.64
   }
 ]
