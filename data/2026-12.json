@@ -129,5 +129,17 @@
       "ZILCH"
     ],
     "solveTimeSeconds": 43.64
+  },
+  {
+    "youtubeId": "wZNw7ANzmPU",
+    "date": "2026-12-12",
+    "correctWord": "AGAVE",
+    "guesses": [
+      "GLASS",
+      "AGAIN",
+      "AGAPE",
+      "AGAVE"
+    ],
+    "solveTimeSeconds": 42.98
   }
 ]
