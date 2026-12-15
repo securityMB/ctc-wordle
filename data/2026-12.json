@@ -141,5 +141,17 @@
       "AGAVE"
     ],
     "solveTimeSeconds": 42.98
+  },
+  {
+    "youtubeId": "yHAg1bfKmKo",
+    "date": "2026-12-14",
+    "correctWord": "VISTA",
+    "guesses": [
+      "SMOKE",
+      "FLASH",
+      "BASIN",
+      "VISTA"
+    ],
+    "solveTimeSeconds": 42.24
   }
 ]
