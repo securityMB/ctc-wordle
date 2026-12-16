@@ -153,5 +153,17 @@
       "VISTA"
     ],
     "solveTimeSeconds": 42.24
+  },
+  {
+    "youtubeId": "1qn0XmyYDyQ",
+    "date": "2026-12-15",
+    "correctWord": "AFIRE",
+    "guesses": [
+      "ABOVE",
+      "AGATE",
+      "AMPLE",
+      "AFIRE"
+    ],
+    "solveTimeSeconds": 55.72
   }
 ]
