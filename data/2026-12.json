@@ -154,5 +154,39 @@
       "REMAP"
     ],
     "solveTimeSeconds": 67.93
+  },
+  {
+    "youtubeId": "yHAg1bfKmKo",
+    "date": "2026-12-14",
+    "correctWord": "VISTA",
+    "guesses": [
+      "SMOKE",
+      "FLASH",
+      "BASIN",
+      "VISTA"
+    ],
+    "solveTimeSeconds": 42.24
+  },
+  {
+    "youtubeId": "1qn0XmyYDyQ",
+    "date": "2026-12-15",
+    "correctWord": "AFIRE",
+    "guesses": [
+      "ABOVE",
+      "AGATE",
+      "AMPLE",
+      "AFIRE"
+    ],
+    "solveTimeSeconds": 55.72
+  },
+  {
+    "youtubeId": "vKMr2M1irBs",
+    "date": "2026-12-16",
+    "correctWord": "LAYUP",
+    "guesses": [
+      "SCRAP",
+      "LAYUP"
+    ],
+    "solveTimeSeconds": 74.77
   }
 ]
