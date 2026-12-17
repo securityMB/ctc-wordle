@@ -165,5 +165,15 @@
       "AFIRE"
     ],
     "solveTimeSeconds": 55.72
+  },
+  {
+    "youtubeId": "vKMr2M1irBs",
+    "date": "2026-12-16",
+    "correctWord": "LAYUP",
+    "guesses": [
+      "SCRAP",
+      "LAYUP"
+    ],
+    "solveTimeSeconds": 74.77
   }
 ]
