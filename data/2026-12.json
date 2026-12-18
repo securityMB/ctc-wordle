@@ -188,5 +188,18 @@
       "LAYUP"
     ],
     "solveTimeSeconds": 74.77
+  },
+  {
+    "youtubeId": "U183prwuOlc",
+    "date": "2026-12-17",
+    "correctWord": "VROOM",
+    "guesses": [
+      "MEANT",
+      "BUMPY",
+      "IDIOM",
+      "GLOOM",
+      "VROOM"
+    ],
+    "solveTimeSeconds": 92.46
   }
 ]
