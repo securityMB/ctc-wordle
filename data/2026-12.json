@@ -201,5 +201,17 @@
       "VROOM"
     ],
     "solveTimeSeconds": 92.46
+  },
+  {
+    "youtubeId": "MgEfCKgDaxc",
+    "date": "2026-12-18",
+    "correctWord": "TREAD",
+    "guesses": [
+      "FINAL",
+      "CREAM",
+      "GREAT",
+      "TREAD"
+    ],
+    "solveTimeSeconds": 44.18
   }
 ]
