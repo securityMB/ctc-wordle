@@ -213,5 +213,17 @@
       "TREAD"
     ],
     "solveTimeSeconds": 44.18
+  },
+  {
+    "youtubeId": "E8w5vXp_vLg",
+    "date": "2026-12-19",
+    "correctWord": "STUCK",
+    "guesses": [
+      "PROVE",
+      "BUILT",
+      "DATUM",
+      "STUCK"
+    ],
+    "solveTimeSeconds": 82.88
   }
 ]
