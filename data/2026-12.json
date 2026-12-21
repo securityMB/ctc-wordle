@@ -225,5 +225,17 @@
       "STUCK"
     ],
     "solveTimeSeconds": 82.88
+  },
+  {
+    "youtubeId": "PFWTRzgTqzE",
+    "date": "2026-12-20",
+    "correctWord": "NEXUS",
+    "guesses": [
+      "CHUMP",
+      "BOGUS",
+      "VIRUS",
+      "NEXUS"
+    ],
+    "solveTimeSeconds": 91.69
   }
 ]
