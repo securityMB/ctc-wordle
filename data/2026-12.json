@@ -237,5 +237,19 @@
       "NEXUS"
     ],
     "solveTimeSeconds": 91.69
+  },
+  {
+    "youtubeId": "zu1LsygqPq0",
+    "date": "2026-12-21",
+    "correctWord": "FLUSH",
+    "guesses": [
+      "CLOWN",
+      "FLIER",
+      "FLAKY",
+      "FLUMP",
+      "FLUFF",
+      "FLUSH"
+    ],
+    "solveTimeSeconds": 74.17
   }
 ]
