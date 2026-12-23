@@ -251,5 +251,16 @@
       "FLUSH"
     ],
     "solveTimeSeconds": 74.17
+  },
+  {
+    "youtubeId": "IiIWUW0nEu8",
+    "date": "2026-12-22",
+    "correctWord": "DOZEN",
+    "guesses": [
+      "CLUCK",
+      "PATER",
+      "DOZEN"
+    ],
+    "solveTimeSeconds": 38.54
   }
 ]
