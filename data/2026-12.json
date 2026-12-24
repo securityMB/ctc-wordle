@@ -262,5 +262,18 @@
       "DOZEN"
     ],
     "solveTimeSeconds": 38.54
+  },
+  {
+    "youtubeId": "H-piclhyIVk",
+    "date": "2026-12-23",
+    "correctWord": "HEDGE",
+    "guesses": [
+      "DIVVY",
+      "WORLD",
+      "BADGE",
+      "FUDGE",
+      "HEDGE"
+    ],
+    "solveTimeSeconds": 44.68
   }
 ]
