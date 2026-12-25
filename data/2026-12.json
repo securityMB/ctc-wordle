@@ -275,5 +275,17 @@
       "HEDGE"
     ],
     "solveTimeSeconds": 44.68
+  },
+  {
+    "youtubeId": "qZ7qXzPt-3M",
+    "date": "2026-12-24",
+    "correctWord": "ABODE",
+    "guesses": [
+      "DUMBO",
+      "BOARD",
+      "ADOBE",
+      "ABODE"
+    ],
+    "solveTimeSeconds": 35.07
   }
 ]
