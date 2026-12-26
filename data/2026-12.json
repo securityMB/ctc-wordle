@@ -287,5 +287,17 @@
       "ABODE"
     ],
     "solveTimeSeconds": 35.07
+  },
+  {
+    "youtubeId": "SJcNrznGM0Y",
+    "date": "2026-12-25",
+    "correctWord": "SWIFT",
+    "guesses": [
+      "DUNCE",
+      "PLAIT",
+      "WRIST",
+      "SWIFT"
+    ],
+    "solveTimeSeconds": 53.59
   }
 ]
