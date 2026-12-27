@@ -299,5 +299,17 @@
       "SWIFT"
     ],
     "solveTimeSeconds": 53.59
+  },
+  {
+    "youtubeId": "dwNsixN2XHM",
+    "date": "2026-12-26",
+    "correctWord": "REACT",
+    "guesses": [
+      "DWEEB",
+      "PLACE",
+      "REACH",
+      "REACT"
+    ],
+    "solveTimeSeconds": 54.59
   }
 ]
