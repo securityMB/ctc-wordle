@@ -311,5 +311,19 @@
       "REACT"
     ],
     "solveTimeSeconds": 54.59
+  },
+  {
+    "youtubeId": "qz83_v-nWXk",
+    "date": "2026-12-27",
+    "correctWord": "GUILT",
+    "guesses": [
+      "EEJIT",
+      "PRINT",
+      "WAIST",
+      "BUILT",
+      "QUILT",
+      "GUILT"
+    ],
+    "solveTimeSeconds": 51.28
   }
 ]
