@@ -325,5 +325,16 @@
       "GUILT"
     ],
     "solveTimeSeconds": 51.28
+  },
+  {
+    "youtubeId": "GM4kzSzslJ4",
+    "date": "2026-12-28",
+    "correctWord": "SLEET",
+    "guesses": [
+      "GALAH",
+      "SLIME",
+      "SLEET"
+    ],
+    "solveTimeSeconds": 42.24
   }
 ]
