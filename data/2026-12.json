@@ -336,5 +336,18 @@
       "SLEET"
     ],
     "solveTimeSeconds": 42.24
+  },
+  {
+    "youtubeId": "rvYHHLzwnSU",
+    "date": "2026-12-29",
+    "correctWord": "IMPLY",
+    "guesses": [
+      "GOOSE",
+      "BLIND",
+      "CAVIL",
+      "FILTH",
+      "IMPLY"
+    ],
+    "solveTimeSeconds": 58.53
   }
 ]
