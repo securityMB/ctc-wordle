@@ -351,6 +351,16 @@
     "solveTimeSeconds": 58.53
   },
   {
+    "youtubeId": "nU90SQiDeTw",
+    "date": "2026-12-30",
+    "correctWord": "TIMID",
+    "guesses": [
+      "IDIOT",
+      "TIMID"
+    ],
+    "solveTimeSeconds": 46.11
+  },
+  {
     "youtubeId": "R7I5WhT8J7U",
     "date": "2026-12-31",
     "correctWord": "SHINY",
