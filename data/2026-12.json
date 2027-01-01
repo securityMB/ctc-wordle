@@ -349,5 +349,18 @@
       "IMPLY"
     ],
     "solveTimeSeconds": 58.53
+  },
+  {
+    "youtubeId": "R7I5WhT8J7U",
+    "date": "2026-12-31",
+    "correctWord": "SHINY",
+    "guesses": [
+      "JOKER",
+      "PLANT",
+      "DYING",
+      "WHINY",
+      "SHINY"
+    ],
+    "solveTimeSeconds": 69.9
   }
 ]
